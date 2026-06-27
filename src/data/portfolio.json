@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "name": "Gabriel Saputra Sihombing",
+    "nim": "2301020102",
+    "role": "Mahasiswa Informatika, Universitas Maritim Raja Ali Haji",
+    "bio": "Saya adalah mahasiswa Program Studi Informatika di Universitas Maritim Raja Ali Haji (UMRAH) angkatan 2023. Memiliki ketertarikan mendalam di bidang Web Development, Keamanan Jaringan, dan teknologi terdesentralisasi (Blockchain). Selain aktif dalam kegiatan akademik perkuliahan, saya juga mendedikasikan waktu saya untuk mengembangkan kepemimpinan dan jejaring melalui organisasi kemahasiswaan serta memiliki pengalaman kerja praktis sebagai Mechanic secara paruh waktu.",
+    "photoUrl": "/profile.jpg",
+    "tagline": "Informatics Student & Tech Enthusiast",
+    "academicStatus": "Aktif - Semester 6"
+  },
+  "skills": [
+    {
+      "id": "1",
+      "category": "Web Development",
+      "items": ["HTML & CSS", "JavaScript (ES6+)", "React.js", "Next.js", "Node.js", "Express.js", "RESTful API"]
+    },
+    {
+      "id": "2",
+      "category": "Blockchain & Database",
+      "items": ["Solidity (Smart Contract)", "Web3.js", "MySQL / PostgreSQL", "Firebase"]
+    },
+    {
+      "id": "3",
+      "category": "Jaringan & Keamanan",
+      "items": ["Wireless Security", "Wireshark", "Aircrack-ng", "Linux System Administration", "Network Protocols"]
+    },
+    {
+      "id": "4",
+      "category": "Soft Skills & Leadership",
+      "items": ["Kepemimpinan", "Manajemen Organisasi", "Kerjasama Tim", "Public Speaking", "Problem Solving"]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-4",
+      "institution": "Universitas Maritim Raja Ali Haji (UMRAH)",
+      "degree": "Sarjana (S1) - Informatika",
+      "period": "2023 - Sekarang",
+      "location": "Tanjungpinang, Kepulauan Riau",
+      "description": "Fokus pada pengembangan perangkat lunak, sistem basis data, jaringan komputer, dan keamanan siber. Menempuh NIM 2301020102 dengan keaktifan dalam proyek akademik berbasis tim dan riset keamanan jaringan."
+    },
+    {
+      "id": "edu-3",
+      "institution": "SMAS RK Bintang Timur Pematangsiantar",
+      "degree": "Sekolah Menengah Atas (SMA)",
+      "period": "2020 - 2023",
+      "location": "Pematangsiantar, Sumatera Utara",
+      "description": "Jurusan MIPA (Matematika dan Ilmu Pengetahuan Alam). Aktif dalam pembelajaran sains dan dasar-dasar teknologi informasi."
+    },
+    {
+      "id": "edu-2",
+      "institution": "SMPN 2 Tanah Jawa",
+      "degree": "Sekolah Menengah Pertama (SMP)",
+      "period": "2017 - 2020",
+      "location": "Simalungun, Sumatera Utara",
+      "description": "Pendidikan dasar tingkat menengah pertama."
+    },
+    {
+      "id": "edu-1",
+      "institution": "SDN 01 Paliaborta",
+      "degree": "Sekolah Dasar (SD)",
+      "period": "2011 - 2017",
+      "location": "Simalungun, Sumatera Utara",
+      "description": "Pendidikan tingkat dasar."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-1",
+      "role": "Ketua Umum",
+      "organization": "Ikatan Mahasiswa Sumatera Utara (IKAMSU)",
+      "period": "2025 - 2026",
+      "description": "Memimpin roda organisasi mahasiswa daerah asal Sumatera Utara di lingkungan UMRAH dan Kepulauan Riau. Mengoordinasikan program kerja pengabdian masyarakat, kaderisasi anggota, serta mempererat jejaring persaudaraan mahasiswa rantau Sumatera Utara."
+    },
+    {
+      "id": "org-2",
+      "role": "Anggota",
+      "organization": "Robotika UMRAH",
+      "period": "2024 - Sekarang",
+      "description": "Aktif berpartisipasi dalam riset, perancangan, dan pengembangan sistem robotika serta pemrograman mikrokontroler di Unit Kegiatan Mahasiswa Robotika UMRAH."
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "work-1",
+      "role": "Mechanic",
+      "company": "Bengkel Sepeda Motor Duta Indo",
+      "period": "2024 - Sekarang",
+      "description": "Melakukan perawatan berkala, diagnosis kerusakan mesin, perbaikan sistem kelistrikan dan mekanik sepeda motor, serta membantu pencatatan administrasi suku cadang bengkel guna menerapkan disiplin kerja dan kemandirian finansial."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "SmartCampus (PROJECT-GRAFKOM)",
+      "description": "Proyek Grafika Komputer (GRAFKOM) yang merancang visualisasi kampus pintar (Smart Campus) secara interaktif menggunakan WebGL/Three.js.",
+      "techStack": ["JavaScript", "WebGL", "Three.js", "HTML5", "CSS3"],
+      "imageUrl": "",
+      "githubUrl": "https://github.com/gabrielgntngg/PROJECT-GRAFKOM.git",
+      "demoUrl": ""
+    },
+    {
+      "id": "proj-2",
+      "title": "UK2 Pemrograman Web",
+      "description": "Tugas Uji Kompetensi 2 untuk mata kuliah Pemrograman Web yang merancang fungsionalitas front-end dan back-end website interaktif.",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+      "imageUrl": "",
+      "githubUrl": "https://github.com/Schartz0/uk2pemweb.git",
+      "demoUrl": ""
+    },
+    {
+      "id": "proj-3",
+      "title": "Proyek MK Analisis Algoritma (PAA Semester 4)",
+      "description": "Proyek implementasi dan analisis kompleksitas waktu/ruang dari algoritma pencarian atau pengurutan tingkat lanjut untuk menyelesaikan studi kasus komputasi.",
+      "techStack": ["Python", "Algorithms", "Complexity Analysis", "Jupyter"],
+      "imageUrl": "",
+      "githubUrl": "https://github.com/MuhammadRidhoFaizal/PAA-Projek-Mk-Sems-4.git",
+      "demoUrl": ""
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1",
+      "title": "Pelantikan Pengurus IKAMSU UMRAH Periode 2025–2026",
+      "category": "Non-akademik",
+      "date": "2025-06-20",
+      "description": "Dilantik secara resmi sebagai Ketua Umum Ikatan Mahasiswa Sumatera Utara (IKAMSU) Universitas Maritim Raja Ali Haji. Acara dihadiri oleh perwakilan organisasi mahasiswa daerah lainnya serta pembina kemahasiswaan.",
+      "imageUrl": ""
+    },
+    {
+      "id": "act-3",
+      "title": "Webinar Cyber Security & Ethical Hacking",
+      "category": "Akademik",
+      "date": "2024-11-12",
+      "description": "Mengikuti kegiatan webinar nasional mengenai tren ancaman siber dan teknik penetration testing sebagai penunjang pengetahuan mata kuliah Keamanan Jaringan Komputer.",
+      "imageUrl": ""
+    }
+  ],
+  "contact": {
+    "email": "gssihombing@student.umrah.ac.id",
+    "phone": "+62 822-1234-5678",
+    "whatsapp": "https://wa.me/6282212345678",
+    "linkedin": "https://linkedin.com/in/gabriel-sihombing",
+    "github": "https://github.com/gabrielgntngg",
+    "instagram": "https://instagram.com/gabrielsihombingggg"
+  },
+  "messages": []
+}
