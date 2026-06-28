@@ -192,7 +192,6 @@ export async function savePortfolioData(data: PortfolioData): Promise<boolean> {
       await put('portfolio.json', JSON.stringify(data, null, 2), {
         access: 'public',
         addRandomSuffix: false,
-        allowOverwrite: true,
       });
       return true;
     } catch (error) {
